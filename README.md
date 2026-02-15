@@ -1,3 +1,14 @@
+[![NumPy](https://img.shields.io/badge/NumPy-1.20+-blue.svg)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-1.3+-purple.svg)](https://pandas.pydata.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
+[![Torchvision](https://img.shields.io/badge/Torchvision-latest-red.svg)](https://pytorch.org/vision/stable/index.html)
+[![OpenCV](https://img.shields.io/badge/OpenCV-ComputerVision-green.svg)](https://opencv.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-blue.svg)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-StatsViz-lightblue.svg)](https://seaborn.pydata.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-ScientificComputing-blue.svg)](https://scipy.org/)
+[![ResNet](https://img.shields.io/badge/Model-ResNet-green.svg)](https://arxiv.org/abs/1512.03385)
+[![CNN](https://img.shields.io/badge/DeepLearning-CNN-important.svg)](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+[![Deep Learning](https://img.shields.io/badge/AI-DeepLearning-blueviolet.svg)](https://en.wikipedia.org/wiki/Deep_learning)
 # Stress-Testing of Convolutional Neural Networks
 
 **Robustness, Interpretability, and Failure Analysis of a Modified ResNet-18 on CIFAR-10**
