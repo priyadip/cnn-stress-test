@@ -1,3 +1,4 @@
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![NumPy](https://img.shields.io/badge/NumPy-1.20+-blue.svg)](https://numpy.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-1.3+-purple.svg)](https://pandas.pydata.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
@@ -9,11 +10,12 @@
 [![ResNet](https://img.shields.io/badge/Model-ResNet-green.svg)](https://arxiv.org/abs/1512.03385)
 [![Grad-CAM](https://img.shields.io/badge/Explainability-GradCAM-blue.svg)](https://arxiv.org/abs/1610.02391)
 
+
 # Stress-Testing of Convolutional Neural Networks
 
 **Robustness, Interpretability, and Failure Analysis of a Modified ResNet-18 on CIFAR-10**
 
-> Deep Learning (DL) — Assignment 1  
+> Deep Learning (DL) - Assignment 1  
 > **Authors:** Priyadip Sau (M25CSA023), Saumya Pancholi (M25CSA027), Suparni Maitra (M25CSA029), Eshani Sawant (M25CSE012)
 
 ---
