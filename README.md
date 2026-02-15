@@ -301,4 +301,4 @@ All results reported in the accompanying PDF report are fully reproducible by ru
 
 ## License
 
-This code is provided for educational purposes as part of the Deep Learning course assignment.
+This code has been developed solely for educational purposes as part of my Deep Learning course assignment at Indian Institute of Technology(IIT) Jodhpur, undertaken within the M.Tech. program(2025-27) in Artificial Intelligence.
