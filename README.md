@@ -7,8 +7,8 @@
 [![Seaborn](https://img.shields.io/badge/Seaborn-StatsViz-lightblue.svg)](https://seaborn.pydata.org/)
 [![SciPy](https://img.shields.io/badge/SciPy-ScientificComputing-blue.svg)](https://scipy.org/)
 [![ResNet](https://img.shields.io/badge/Model-ResNet-green.svg)](https://arxiv.org/abs/1512.03385)
-[![CNN](https://img.shields.io/badge/DeepLearning-CNN-important.svg)](https://en.wikipedia.org/wiki/Convolutional_neural_network)
-[![Deep Learning](https://img.shields.io/badge/AI-DeepLearning-blueviolet.svg)](https://en.wikipedia.org/wiki/Deep_learning)
+[![Grad-CAM](https://img.shields.io/badge/Explainability-GradCAM-blue.svg)](https://arxiv.org/abs/1610.02391)
+
 # Stress-Testing of Convolutional Neural Networks
 
 **Robustness, Interpretability, and Failure Analysis of a Modified ResNet-18 on CIFAR-10**
