@@ -42,7 +42,7 @@ echo "Figures dir: $FIGURES_DIR"
 export PYTHONUNBUFFERED=1
 
 # -------- CONDA SETUP (IMPORTANT) -------
-export CONDARC=/scratch/data/Your user name/conda/condarc
+export CONDARC=/scratch/data/${USERNAME}/conda/condarc
 
 module purge
 module load anaconda3/2024
